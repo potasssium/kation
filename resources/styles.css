@@ -1,0 +1,12 @@
+window {
+    background-color: #181818;
+    color: #dedede;
+}
+
+searchentry {
+    margin: 12px;
+    padding: 8px;
+    background-color: #252525;
+    border-radius: 8px;
+    font-size: 14px;
+}

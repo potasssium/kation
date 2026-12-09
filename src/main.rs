@@ -1,9 +1,9 @@
-use gtk4 as gtk
+use gtk4 as gtk;
 use gtk::prelude::*;
 
 mod ui;
 
-dn main() {
+fn main() {
     //Init gtk app
     let app = gtk::Application::builder()
         .application_id("dev.potassium.kation")
