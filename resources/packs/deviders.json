@@ -1,0 +1,290 @@
+{
+    "name": "Dividers",
+    "author": "potassium",
+    "version": "1.0.0",
+    "description": "A collection of decorative Unicode dividers.",
+    "entries": [
+        {
+            "text": "· · ─ ·✶· ─ · ·",
+            "name": "Simple Star Divider",
+            "category": "Divider",
+            "tags": ["divider", "star", "line", "dot", "minimal", "decorative"]
+        },
+        {
+            "text": "────── ༚༅༚˳.༊.˳༚༅༚ ──────",
+            "name": "Wind Divider",
+            "category": "Divider",
+            "tags": ["divider", "wind", "line", "nature", "ornament", "decorative"]
+        },
+        {
+            "text": "────── 𓂃✿𓈒𓏸 ──────",
+            "name": "Floating Flower Divider",
+            "category": "Divider",
+            "tags": ["divider", "flower", "line", "nature", "floral", "cute", "decorative"]
+        },
+        {
+            "text": "────── ༚༅༚˳.୨୧.˳༚༅༚ ──────",
+            "name": "Ornamental Bow Divider",
+            "category": "Divider",
+            "tags": ["divider", "bow", "wind", "line", "ornament", "cute", "decorative"]
+        },
+        {
+            "text": "────── ☘︎.˚⋆˚｡⋆ ──────",
+            "name": "Clover Sparkle Divider",
+            "category": "Divider",
+            "tags": ["divider", "star", "leaf", "clover", "sparkle", "nature", "line", "decorative"]
+        },
+        {
+            "text": "────── °⋰˚♡⋰˚.☆ ──────",
+            "name": "Celestial Heart Line Divider",
+            "category": "Divider",
+            "tags": ["divider", "star", "heart", "line", "celestial", "cute", "decorative"]
+        },
+        {
+            "text": "────── .‿୨˚̣̣̣͙୧‿. ──────",
+            "name": "Large Bow Divider",
+            "category": "Divider",
+            "tags": ["divider", "bow", "line", "curve", "cute", "decorative"]
+        },
+        {
+            "text": "────── ⋮°˖✧𓆩✧𓆪✧˖°⋮ ──────",
+            "name": "Angelic Wing Divider",
+            "category": "Divider",
+            "tags": ["divider", "star", "wing", "angel", "sparkle", "celestial", "line", "decorative"]
+        },
+        {
+            "text": "────── ｡•┈୨♡୧┈•｡ ──────",
+            "name": "Dotted Heart Line Divider",
+            "category": "Divider",
+            "tags": ["divider", "heart", "bow", "line", "dot", "cute", "decorative"]
+        },
+        {
+            "text": "────── ෆ˚⋆୨୧⋆˚ෆ ──────",
+            "name": "Heart Bow Divider",
+            "category": "Divider",
+            "tags": ["divider", "heart", "bow", "star", "line", "cute", "decorative"]
+        },
+        {
+            "text": "────── ✧˖°.⊹࣪˖^._.^ฅ⊹࣪˖°.✧ ──────",
+            "name": "Sparkling Cat Divider",
+            "category": "Divider",
+            "tags": ["divider", "star", "cat", "animal", "paw", "sparkle", "cute", "kaomoji", "line", "decorative"]
+        },
+        {
+            "text": "────── ｡₊°༺❤︎༻°₊｡ ──────",
+            "name": "Ornamental Heart Divider",
+            "category": "Divider",
+            "tags": ["divider", "heart", "wind", "ornament", "sparkle", "cute", "line", "decorative"]
+        },
+        {
+            "text": "────── ✦.⁺.✦.⁺.✦ ──────",
+            "name": "Triple Star Divider",
+            "category": "Divider",
+            "tags": ["divider", "star", "sparkle", "celestial", "line", "minimal", "decorative"]
+        },
+        {
+            "text": "────── ∘°∘♡∘°∘ ──────",
+            "name": "Circle Heart Divider",
+            "category": "Divider",
+            "tags": ["divider", "heart", "circle", "dot", "line", "cute", "minimal", "decorative"]
+        },
+        {
+            "text": "────── ⋆✮ཐི⋆𖤍⋆ཋྀ✮⋆ ──────",
+            "name": "Celestial Bat Divider",
+            "category": "Divider",
+            "tags": ["divider", "star", "bat", "wing", "goth", "alt", "alternative", "celestial", "line", "decorative"]
+        },
+        {
+            "text": "────── ༚༅༚˳.♱.˳༚༅༚ ──────",
+            "name": "Ornamental Cross Divider",
+            "category": "Divider",
+            "tags": ["divider", "cross", "wind", "ornament", "goth", "alt", "alternative", "line", "decorative"]
+        },
+        {
+            "text": "────── 𓆩༻˚•∘♡∘•˚༺𓆪 ──────",
+            "name": "Winged Heart Divider",
+            "category": "Divider",
+            "tags": ["divider", "heart", "wing", "angel", "circle", "ornament", "line", "decorative"]
+        },
+        {
+            "text": "────── ‧⋆✧˚₊‧⋆.✧˚₊‧⋆‧ ──────",
+            "name": "Stardust Line Divider",
+            "category": "Divider",
+            "tags": ["divider", "star", "sparkle", "celestial", "space", "line", "decorative"]
+        },
+        {
+            "text": "────── ⋆˙⟡ꨄ⟡˙⋆ ──────",
+            "name": "Diamond Heart Divider",
+            "category": "Divider",
+            "tags": ["divider", "star", "heart", "diamond", "sparkle", "line", "cute", "decorative"]
+        },
+        {
+            "text": "────── ♥︎₊˚ ──────",
+            "name": "Minimal Heart Divider",
+            "category": "Divider",
+            "tags": ["divider", "heart", "sparkle", "line", "cute", "minimal", "decorative"]
+        },
+        {
+            "text": "˖⊹┈┈┈♰┈┈┈⊹",
+            "name": "Gothic Cross Divider",
+            "category": "Divider",
+            "tags": ["divider", "cross", "star", "sparkle", "goth", "alt", "alternative", "line", "decorative"]
+        },
+        {
+            "text": "꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷꒷꒦꒷꒦꒷",
+            "name": "Goo Drip Divider",
+            "category": "Divider",
+            "tags": ["divider", "goo", "drip", "slime", "wave", "curve", "repeating", "decorative"]
+        },
+        {
+            "text": "✼••┈┈┈๑⋅⋯୨˚୧⋯⋅๑┈┈┈••✼",
+            "name": "Snowflake Bow Divider",
+            "category": "Divider",
+            "tags": ["divider", "bow", "snowflake", "snow", "winter", "line", "dot", "cute", "decorative"]
+        },
+        {
+            "text": "──･｡☆*☽*☆.──",
+            "name": "Crescent Moon Divider",
+            "category": "Divider",
+            "tags": ["divider", "moon", "crescent", "star", "sky", "space", "night", "celestial", "line", "decorative"]
+        },
+        {
+            "text": "+:★:+*━━━*+:★:+*━━━*+:★:+*",
+            "name": "Bold Star Divider",
+            "category": "Divider",
+            "tags": ["divider", "star", "sparkle", "bold", "line", "repeating", "decorative"]
+        },
+        {
+            "text": "°°°°°°°°°°°°°°°°°°°°°°°°°°°°",
+            "name": "Circle Divider",
+            "category": "Divider",
+            "tags": ["divider", "circle", "dot", "line", "repeating", "minimal"]
+        },
+        {
+            "text": ".˳˳.⋅ॱ❤︎ᩙ.˳˳.⋅ॱ❤︎ᩙ.˳˳.⋅ॱ❤︎ᩙ.˳˳.⋅ॱ❤︎ᩙ",
+            "name": "Repeating Heart Divider",
+            "category": "Divider",
+            "tags": ["divider", "heart", "circle", "dot", "long", "repeating", "cute", "decorative"]
+        },
+        {
+            "text": "✎_ _ _ _",
+            "name": "Pencil Divider",
+            "category": "Divider",
+            "tags": ["divider", "writing", "pencil", "school", "stationery", "line", "dashed", "minimal"]
+        },
+        {
+            "text": "｡.✩⊹。⊹꣑୧⊹˖˚⊹⋆♡✴︎˚⋆⋮",
+            "name": "Celestial Heart Divider",
+            "category": "Divider",
+            "tags": ["divider", "star", "heart", "bow", "sparkle", "cute", "celestial", "decorative"]
+        },
+        {
+            "text": "✄-------------------",
+            "name": "Scissors Divider",
+            "category": "Divider",
+            "tags": ["divider", "scissors", "cut", "craft", "stationery", "line", "dashed", "minimal"]
+        },
+        {
+            "text": "-⟡⋆˙-⟡⋆˙-⟡⋆˙-⟡⋆˙-⟡⋆˙-",
+            "name": "Repeating Diamond Divider",
+            "category": "Divider",
+            "tags": ["divider", "star", "sparkle", "diamond", "line", "repeating", "decorative"]
+        },
+        {
+            "text": "‧⋆✧˚₊‧⋆.✧˚₊‧⋆‧‧⋆✧˚₊‧⋆.✧˚₊‧⋆‧",
+            "name": "Long Sparkle Divider",
+            "category": "Divider",
+            "tags": ["divider", "star", "sparkle", "long", "repeating", "celestial", "decorative"]
+        },
+        {
+            "text": ".𖥔݁˖.𖥔݁˖.𖥔݁˖.𖥔݁˖.𖥔݁.𖥔݁˖.𖥔݁˖.𖥔݁˖.𖥔݁˖.𖥔݁",
+            "name": "Twinkling Star Divider",
+            "category": "Divider",
+            "tags": ["divider", "star", "sparkle", "repeating", "long", "celestial", "decorative"]
+        },
+        {
+            "text": "⧣₊˚﹒✦₊⧣₊˚𓂃★⸝⸝⧣₊˚﹒✦₊⧣₊˚",
+            "name": "Stardust Divider",
+            "category": "Divider",
+            "tags": ["divider", "star", "sparkle", "space", "celestial", "decorative"]
+        },
+        {
+            "text": "•───୨୧───•",
+            "name": "Simple Bow Divider",
+            "category": "Divider",
+            "tags": ["divider", "bow", "line", "dot", "cute", "minimal", "decorative"]
+        },
+        {
+            "text": "•·················•·················•·················•",
+            "name": "Dotted Line Divider",
+            "category": "Divider",
+            "tags": ["divider", "dot", "circle", "line", "long", "repeating", "minimal"]
+        },
+        {
+            "text": "⌓⌓⌓⌓⌓⌓⌓⌓⌓⌓⌓⌓",
+            "name": "Scalloped Divider",
+            "category": "Divider",
+            "tags": ["divider", "curve", "arch", "scallop", "wave", "repeating", "minimal"]
+        },
+        {
+            "text": "𓂃𓈒⟡・𓂃𓈒⟡・𓂃𓈒⟡・𓂃𓈒⟡",
+            "name": "Floating Star Divider",
+            "category": "Divider",
+            "tags": ["divider", "star", "sparkle", "wind", "diamond", "repeating", "decorative"]
+        },
+        {
+            "text": "⋆˖୨୧------------୨୧˖⋆",
+            "name": "Double Bow Divider",
+            "category": "Divider",
+            "tags": ["divider", "bow", "star", "sparkle", "line", "dashed", "cute", "decorative"]
+        },
+        {
+            "text": "︵‿⊹︵‿୨♡୧‿︵⊹‿︵",
+            "name": "Wavy Heart Bow Divider",
+            "category": "Divider",
+            "tags": ["divider", "heart", "bow", "wave", "curve", "sparkle", "cute", "decorative"]
+        },
+        {
+            "text": "୨୧┈┈┈┈┈┈┈┈୨୧",
+            "name": "Dotted Bow Divider",
+            "category": "Divider",
+            "tags": ["divider", "bow", "line", "dot", "cute", "minimal", "decorative"]
+        },
+        {
+            "text": "⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹",
+            "name": "Sparkling Heart Bow Divider",
+            "category": "Divider",
+            "tags": ["divider", "heart", "bow", "sparkle", "wave", "curve", "cute", "decorative"]
+        },
+        {
+            "text": ": ・꣑୧・┈・┈・꣑୧・┈・┈・꣑୧・ :",
+            "name": "Repeating Bow Divider",
+            "category": "Divider",
+            "tags": ["divider", "bow", "dot", "line", "repeating", "cute", "decorative"]
+        },
+        {
+            "text": "𖡡⏝𖡡.𖡡⏝𖡡.𖡡⏝𖡡.𖡡",
+            "name": "Ornamental Garland Divider",
+            "category": "Divider",
+            "tags": ["divider", "garland", "ornament", "curve", "wave", "repeating", "decorative"]
+        },
+        {
+            "text": "ᯓ :ִ ࣪✮ ݁∶ ᯓ :ִ ࣪✧ ݁∶ᯓ :ִ ࣪✩ ݁∶⊹˖ᯓ⭑",
+            "name": "Shooting Star Divider",
+            "category": "Divider",
+            "tags": ["divider", "star", "shooting star", "comet", "sparkle", "space", "celestial", "long", "decorative"]
+        },
+        {
+            "text": ". ₊ ⊹ . ₊˖ . ₊. ₊ ⊹ . ₊˖ . ₊",
+            "name": "Minimal Sparkle Divider",
+            "category": "Divider",
+            "tags": ["divider", "sparkle", "star", "dot", "minimal", "repeating", "decorative"]
+        },
+        {
+            "text": "✩┈┈∘*┈୨୧┈*∘┈┈✩",
+            "name": "Celestial Bow Divider",
+            "category": "Divider",
+            "tags": ["divider", "star", "bow", "circle", "sparkle", "line", "cute", "celestial", "decorative"]
+        }
+    ]
+}

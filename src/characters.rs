@@ -1,6 +1,6 @@
 use unicode_names2::name;
 
-pub struct Character {
+pub struct Entry {
     pub symbol: char,
     pub name: String,
     pub codepoint: u32  //num unicode value
@@ -8,7 +8,7 @@ pub struct Character {
 
 //gen a vector containing named unicode chars
 
-pub fn generate_chars() -> Vec<Character> {
+pub fn generate_chars() -> Vec<Entry> {
     //create empty vector to store the chars
     let mut characters = Vec::new();
 
@@ -21,7 +21,7 @@ pub fn generate_chars() -> Vec<Character> {
             }
 
             if let Some(char_name) = name(symbol){
-                characters.push(Character {
+                characters.push(Entry {
                     symbol, name: char_name.to_string(), codepoint
                 });
             }
