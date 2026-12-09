@@ -1,41 +1,79 @@
+/* Main window */
 window {
     background-color: #181818;
     color: #dedede;
 }
 
-searchentry {
-    margin: 12px;
+/* Category sidebar */
+.sidebar {
+    background-color: #202020;
     padding: 8px;
+    border-right: 1px solid #303030;
+}
+
+/* Individual category rows */
+.sidebar row {
+    padding: 10px 12px;
+    margin: 2px 0;
+    border-radius: 6px;
+}
+
+/* Hovered category */
+.sidebar row:hover {
+    background-color: #303030;
+}
+
+/* Selected category */
+.sidebar row:selected {
+    background-color: #986868;
+    color: #ffffff;
+}
+
+/* Main content area */
+.content {
+    padding: 12px;
+}
+
+/* Search bar */
+searchentry {
     background-color: #252525;
+    border: 1px solid #353535;
     border-radius: 8px;
+    padding: 8px;
     font-size: 14px;
 }
 
-headerbar {
-    background-color: #252525;
-    color: #dedede;
-    border: none;
-}
-
+/* Character labels */
 .character {
     font-size: 24px;
     padding: 6px;
 }
 
+/* Character grid */
+gridview {
+    background-color: transparent;
+}
+
+/* Individual grid cells */
 gridview > child {
     background-color: #252525;
     border-radius: 6px;
     margin: 3px;
 }
 
+/* Hovered character */
 gridview > child:hover {
     background-color: #383838;
 }
 
+/* Selected character */
 gridview > child:selected {
     background-color: #986868;
 }
 
-gridview {
-    background-color: transparent;
+/* Scrollbars */
+scrollbar slider {
+    background-color: #454545;
+    border-radius: 6px;
+    min-width: 5px;
 }

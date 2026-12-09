@@ -17,3 +17,15 @@ pub fn load_library() -> Vec<Entry> {
 
     entries
 }
+
+pub fn get_categories(entries: &[Entry]) -> Vec<String> {
+    let mut categories = Vec::new();
+    for entry in entries {
+        if !categories.contains(&entry.category) {
+            categories.push(entry.category.clone());
+        }
+    }
+    categories.sort();
+    categories.insert(0, String::from("All"));
+    categories
+}

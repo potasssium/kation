@@ -4,54 +4,48 @@ use gtk::prelude::*;
 pub fn build(app: &gtk::Application) {
     load_css();
 
-    //create the app window
     let window = gtk::ApplicationWindow::builder()
         .application(app)
         .title("Kation")
-        .default_width(550)
-        .default_height(400)
+        .default_width(700)
+        .default_height(450)
         .resizable(true)
         .build();
 
-    //creates the main container
-    let container = gtk::Box::new(gtk::Orientation::Vertical, 10);
+    let entries = crate::library::load_library();
+    let categories = crate::library::get_categories(&entries);
+    let container = gtk::Box::new(gtk::Orientation::Horizontal, 0);
+    let sidebar = super::sidebar::build(&categories);
+    let sidebar_scroll = gtk::ScrolledWindow::new();
+    sidebar_scroll.set_size_request(150, -1);
+    sidebar_scroll.set_child(Some(&sidebar));
 
-    //search bar
+    let content = gtk::Box::new(gtk::Orientation::Vertical, 10);
+    content.add_css_class("content");
+    content.set_hexpand(true);
+
     let search = gtk::SearchEntry::new();
-    search.set_placeholder_text(Some("Search characters..."));
+    search.set_placeholder_text(Some("Search symbols..."));
 
-    //add search bar to the container
-    container.append(&search);
-    let grid = super::grid::build(&search);
-    container.append(&grid);
+    let grid = super::grid::build(&search, &sidebar, entries);
+    sidebar.select_row(sidebar.row_at_index(0).as_ref());
+    content.append(&search);
+    content.append(&grid);
 
-    //adds the container to the window
+    container.append(&sidebar_scroll);
+    container.append(&content);
+
     window.set_child(Some(&container));
-
-    //Header to allow dragging
-    let header = gtk::HeaderBar::new();
-    let title = gtk::Label::new(Some("Kation"));
-    header.set_title_widget(Some(&title));
-    window.set_titlebar(Some(&header));
-
-    //display
     window.present();
-
-    //focus search bar
     search.grab_focus();
 }
 
-
 fn load_css() {
-    //css provider
     let provider = gtk::CssProvider::new();
-
-    //loads stylesheet
     provider.load_from_data(
         include_str!("../../resources/styles.css")
     );
 
-    //applies css
     if let Some(display) = gtk::gdk::Display::default() {
         gtk::style_context_add_provider_for_display(
             &display,

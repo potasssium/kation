@@ -1,6 +1,6 @@
 use gtk4 as gtk;
 use gtk::prelude::*;
-
+mod clipboard;
 mod characters;
 mod packs;
 mod library;
