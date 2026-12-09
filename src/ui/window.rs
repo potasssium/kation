@@ -22,9 +22,17 @@ pub fn build(app: &gtk::Application) {
 
     //add search bar to the container
     container.append(&search);
+    let grid = super::grid::build(&search);
+    container.append(&grid);
 
     //adds the container to the window
     window.set_child(Some(&container));
+
+    //Header to allow dragging
+    let header = gtk::HeaderBar::new();
+    let title = gtk::Label::new(Some("Kation"));
+    header.set_title_widget(Some(&title));
+    window.set_titlebar(Some(&header));
 
     //display
     window.present();
