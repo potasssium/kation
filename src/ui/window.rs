@@ -22,9 +22,9 @@ pub fn build(app: &gtk::Application) {
 
     //add search bar to the container
     container.append(&search);
-    let grid = super::grid::build();
+    let grid = super::grid::build(&search);
     container.append(&grid);
-    
+
     //adds the container to the window
     window.set_child(Some(&container));
 

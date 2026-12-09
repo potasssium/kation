@@ -1,20 +1,47 @@
 use gtk4 as gtk;
 use gtk::prelude::*;
+use gtk::{gio, glib};
+use std::rc::Rc;
+use std::cell::RefCell;
+use crate::characters::{Character, generate_chars};
 
-use crate::characters::generate_chars;
-
-pub fn build() -> gtk::ScrolledWindow { //scrollable
+pub fn build(search: &gtk::SearchEntry) -> gtk::ScrolledWindow { //scrollable
     let characters = generate_chars();
-    let model = gtk::StringList::new(&[]);
+
+    let model = gio::ListStore::new::<glib::BoxedAnyObject>();   //change to gio
 
     //add each symbol to the model
-    for character in &characters {
-        model.append(&character.symbol.to_string());
+    for character in characters {
+        model.append(&glib::BoxedAnyObject::new(character));
     }
-    let selection = gtk::SingleSelection::new(Some(model));
-    let factory = gtk::SignalListItemFactory::new();
-    factory.connect_setup(|_, item| {
+    let query = Rc::new(RefCell::new(String::new()));
+    let filter_query = Rc::clone(&query);
+    let filter = gtk::CustomFilter::new(move |object| {
+        let object = object.downcast_ref::<glib::BoxedAnyObject>().unwrap();
+        let character = object.borrow::<Character>();
+        let query = filter_query.borrow();
+        if query.is_empty() {
+            return true;
+        }
+        character.name.to_lowercase().contains(query.as_str()) || character.symbol.to_string().contains(query.as_str()) || format!("U+{:04X}", character.codepoint).to_lowercase().contains(query.as_str())
+    });
 
+    let filtered_model = gtk::FilterListModel::new(
+        Some(model),
+        Some(filter.clone()),
+    );
+
+    filtered_model.set_incremental(true);
+
+    search.connect_search_changed(move |entry| {
+        *query.borrow_mut() = entry.text().to_lowercase(); //replace previous query with current text
+        filter.changed(gtk::FilterChange::Different);
+    });
+
+    let selection = gtk::SingleSelection::new(Some(filtered_model));
+    let factory = gtk::SignalListItemFactory::new();
+
+    factory.connect_setup(|_, item| {
         let item = item.downcast_ref::<gtk::ListItem>().unwrap();
         let label = gtk::Label::new(None);
         label.set_size_request(48, 48);
@@ -22,20 +49,18 @@ pub fn build() -> gtk::ScrolledWindow { //scrollable
         item.set_child(Some(&label));
     });
 
-    //update grid cell when assigned char
     factory.connect_bind(|_, item| {
         let item = item.downcast_ref::<gtk::ListItem>().unwrap();
         let label = item.child().unwrap().downcast::<gtk::Label>().unwrap();
-        let character = item.item().unwrap().downcast::<gtk::StringObject>().unwrap();
-        label.set_text(&character.string());    //display char
+        let object = item.item().unwrap().downcast::<glib::BoxedAnyObject>().unwrap();
+        let character = object.borrow::<Character>();
+        label.set_text(&character.symbol.to_string());
+        label.set_tooltip_text(Some(&character.name));
     });
 
-    //create grid using selection model and factory
     let grid = gtk::GridView::new(Some(selection), Some(factory));
-
     grid.set_min_columns(4);
     grid.set_max_columns(10);
-
     let scroll = gtk::ScrolledWindow::new();
     scroll.set_vexpand(true);
     scroll.set_child(Some(&grid));
