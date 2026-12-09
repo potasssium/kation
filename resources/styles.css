@@ -10,3 +10,9 @@ searchentry {
     border-radius: 8px;
     font-size: 14px;
 }
+
+headerbar {
+    background-color: #252525;
+    color: #dedede;
+    border: none;
+}
