@@ -16,3 +16,26 @@ headerbar {
     color: #dedede;
     border: none;
 }
+
+.character {
+    font-size: 24px;
+    padding: 6px;
+}
+
+gridview > child {
+    background-color: #252525;
+    border-radius: 6px;
+    margin: 3px;
+}
+
+gridview > child:hover {
+    background-color: #383838;
+}
+
+gridview > child:selected {
+    background-color: #986868;
+}
+
+gridview {
+    background-color: transparent;
+}
