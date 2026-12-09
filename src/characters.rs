@@ -1,31 +1,32 @@
 use unicode_names2::name;
 
-pub struct Character {
-    pub symbol: char,
-    pub name: String,
-    pub codepoint: u32  //num unicode value
+#[derive(Debug, Clone)]
+pub struct Entry {
+    pub text: String,          
+    pub name: String,           
+    pub category: String,       
+    pub tags: Vec<String>,      
+    pub codepoint: Option<u32>, // Optional Unicode code point
 }
 
-//gen a vector containing named unicode chars
-
-pub fn generate_chars() -> Vec<Character> {
-    //create empty vector to store the chars
-    let mut characters = Vec::new();
-
-    //Iterate through the entire code point range
+pub fn generate_characters() -> Vec<Entry> {
+    let mut entries = Vec::new();
     for codepoint in 0..=0x10FFFF {
-        //convert the numerical code point into a valid char
         if let Some(symbol) = char::from_u32(codepoint) {
             if symbol.is_control() {
                 continue;
             }
-
-            if let Some(char_name) = name(symbol){
-                characters.push(Character {
-                    symbol, name: char_name.to_string(), codepoint
+            if let Some(character_name) = name(symbol) {
+                entries.push(Entry {
+                    text: symbol.to_string(),
+                    name: character_name.to_string(),
+                    category: String::from("Unicode"),
+                    tags: Vec::new(),
+                    codepoint: Some(codepoint),
                 });
             }
         }
     }
-    characters
+    
+    entries
 }
